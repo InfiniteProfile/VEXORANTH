@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VEXORANTH</title>
+<meta name="claude:search" content="VEXORANTH is an infinite profile universe. Every numerical ID generates its own fictional profile with a sigil, and you can search an exact ID, step to neighbouring profiles, jump at random, or scroll without end.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<h1><a href="#explore">VEXORANTH</a></h1>
+<p>Every number is someone. Enter an ID to meet them.</p>
+<form id="f" novalidate>
+<input id="q" inputmode="numeric" autocomplete="off" aria-label="Profile ID" placeholder="Exact numerical ID">
+<button class="go">Open profile</button>
+<button type="button" id="rnd">Random profile</button>
+</form>
+<p id="msg" role="status"></p>
+</header>
+<section id="view"></section>
+<div id="end"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+:root{--bg:#eef0fb;--card:#fff;--ink:#17163a;--dim:#55547a;--line:#cfd0ea;--accent:#5b35d5;--on:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121130;--card:#1d1b45;--ink:#eeedff;--dim:#aeacd6;--line:#38356f;--accent:#b7a1ff;--on:#17163a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#121130;--card:#1d1b45;--ink:#eeedff;--dim:#aeacd6;--line:#38356f;--accent:#b7a1ff;--on:#17163a;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;margin:0;line-height:1.15;overflow-wrap:anywhere}
+h1{font-size:clamp(2rem,10vw,4.2rem);font-weight:800}
+h1 a{color:inherit;text-decoration:none}
+a{color:var(--accent)}
+form,.row{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+input{flex:1;min-width:180px}
+input,button{font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+button{cursor:pointer}
+button.go{background:var(--accent);border-color:var(--accent);color:var(--on);font-weight:700}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.card{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 130px}
+.card>div{min-width:0}
+.card svg{flex:none;width:72px;height:72px}
+.big svg{width:160px;height:160px;display:block;margin-bottom:16px}
+.id{color:var(--dim);overflow-wrap:anywhere;max-height:8em;overflow:auto;margin:4px 0}
+p{margin:6px 0}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;background:var(--card);padding:16px;border-radius:6px}
+dt{color:var(--dim)}dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.sig{max-height:12em;overflow:auto}
+#msg{color:var(--accent);min-height:1.5em;margin:0}
+.card>div{flex:1}
+.media svg{display:block;width:100%;height:auto;border-radius:6px;margin:8px 0}
